@@ -1,0 +1,9 @@
+gradio==4.19.2
+transformers==4.39.0
+torch
+sentencepiece
+scikit-learn
+pandas
+joblib
+sentence-transformers
+openai>=1.12.0

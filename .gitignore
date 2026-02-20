@@ -1,3 +1,4 @@
 .env
 prj_env/
 data/raw/
+models/model_sentiment_analysis_distilbert/model.safetensors
